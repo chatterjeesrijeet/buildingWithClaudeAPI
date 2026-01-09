@@ -1,0 +1,27 @@
+[project]
+name = "buildingwithclaudeapi"
+version = "0.1.0"
+description = "This is the repo for the coursera course Building with the claude API."
+authors = [
+    {name = "Srijeet Chatterjee",email = "champ.srijeet@gmail.com"}
+]
+readme = "README.md"
+requires-python = "^3.11"
+dependencies = [
+    "anthropic (>=0.75.0,<0.76.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "notebook (>=7.5.1,<8.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "jupyterlab (>=4.5.1,<5.0.0)",
+    "ipykernel (>=7.1.0,<8.0.0)",
+    "ruff (>=0.14.10,<0.15.0)",
+    "black (>=25.12.0,<26.0.0)",
+    "pytest (>=9.0.2,<10.0.0)"
+]
